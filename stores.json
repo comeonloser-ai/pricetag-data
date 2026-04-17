@@ -1,0 +1,57 @@
+{
+&quot;version&quot;: 2,
+&quot;last_updated&quot;: &quot;2026-03-29&quot;,
+&quot;countries&quot;: [
+{
+&quot;code&quot;: &quot;GB&quot;,
+&quot;name&quot;: &quot;United Kingdom&quot;,
+&quot;flag&quot;: &quot;gb&quot;,
+&quot;stores&quot;: [
+&quot;Tesco&quot;,
+&quot;Sainsbury&#39;s&quot;,
+&quot;Asda&quot;,
+&quot;Lidl&quot;,
+&quot;Aldi&quot;,
+&quot;Morrisons&quot;,
+&quot;Waitrose&quot;,
+&quot;Co-op&quot;,
+&quot;Iceland&quot;,
+&quot;Marks &amp; Spencer&quot;
+]
+},
+{
+&quot;code&quot;: &quot;HK&quot;,
+&quot;name&quot;: &quot;Hong Kong&quot;,
+&quot;flag&quot;: &quot;hk&quot;,
+&quot;stores&quot;: [
+&quot;Welcome&quot;,
+&quot;Parkshop&quot;,
+&quot;HKTVMall&quot;,
+&quot;Taste&quot;,
+&quot;CitySuper&quot;,
+&quot;Wellcome&quot;
+]
+},
+{
+&quot;code&quot;: &quot;CN&quot;,
+&quot;name&quot;: &quot;China&quot;,
+&quot;flag&quot;: &quot;cn&quot;,
+&quot;stores&quot;: [
+&quot;[ Add CN store 1 ]&quot;,
+&quot;[ Add CN store 2 ]&quot;,
+&quot;[ Add CN store 3 ]&quot;
+]
+},
+{
+&quot;code&quot;: &quot;JP&quot;,
+&quot;name&quot;: &quot;Japan&quot;,
+&quot;flag&quot;: &quot;jp&quot;,
+&quot;stores&quot;: [
+&quot;[ Add JP store 1 ]&quot;,
+
+&quot;[ Add JP store 2 ]&quot;,
+&quot;[ Add JP store 3 ]&quot;
+]
+}
+]
+}
